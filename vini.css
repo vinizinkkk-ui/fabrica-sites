@@ -329,9 +329,17 @@ input{
 .karol{
   position: relative;
   right: 250px;
-  width: 20px;
+  width: 15px;
 }
   label{
     position: relative;
-    right: 150px;
+    right: 190px;
+  }
+  .lucas{
+      position: relative;
+  right: 190px;
+  top: -6px;
+  }
+  .angry{
+    text-align: center;
   }
