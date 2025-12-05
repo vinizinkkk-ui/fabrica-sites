@@ -56,6 +56,7 @@ fieldset {
 }
 .cucurella{
   font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  
 }
 .nome {
   text-align: center;
@@ -275,12 +276,16 @@ a{
   text-align: center;
   font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
 }
-img{
+.otamendi {
   width: 850px;
-
+  box-shadow: 0px 0px 60px 5px rgba(0, 0, 0, 0.4);
+  transition: 0.3s;
 }
+
+
+
 fieldset{
-  background-color: aliceblue;
+  background-color: rgb(227, 212, 240);
    box-shadow: 0px 0px 60px 5px rgba(0, 0, 0, 0.4);
    position: relative;
   left: 700px;
@@ -306,12 +311,13 @@ fieldset{
   background-color: #000000;
 }
 textarea{
-  
+  background-color: #e7e7e7;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
 }
 input{
   border:none;
   border-radius: 2px;
-  background-color: #c9ade8;
+  background-color: #c2b6cf;
   height: 25px;
   width: 500px;
   font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
@@ -336,10 +342,25 @@ input{
     right: 190px;
   }
   .lucas{
-      position: relative;
-  right: 190px;
-  top: -6px;
+     align-items: center;
   }
   .angry{
-    text-align: center;
+    position: relative;
+    right: 5px;
+  }
+  .pedrohenrique{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+  }
+  ol{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  }
+  .felipe{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+  }
+  .eu{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  }
+  .musica{
+    position: relative;
+    right: 10px;
   }
